@@ -1,4 +1,6 @@
 # Chexpire wiki
 
-## Screeshots
+## Screenshots
+
+![](http://gcolpart.evolix.net/pics/chexpire-dashboard-screenshot.png)
 
